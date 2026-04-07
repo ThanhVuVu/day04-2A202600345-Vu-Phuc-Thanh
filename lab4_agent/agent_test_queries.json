@@ -1,0 +1,25 @@
+{
+  "tests": [
+    {
+      "id": "test_1_direct_answer_no_tool",
+      "user_query": "Xin chào! Tôi đang muốn đi du lịch nhưng chưa biết đi đâu."
+    },
+    {
+      "id": "test_2_single_tool_call_search_flights",
+      "user_query": "Tìm giúp tôi chuyến bay từ Hà Nội đi Đà Nẵng"
+    },
+    {
+      "id": "test_3_multi_step_tool_chaining",
+      "user_query": "Tôi ở Hà Nội, muốn đi Phú Quốc 2 đêm, budget 5 triệu. Tư vấn giúp!"
+    },
+    {
+      "id": "test_4_missing_info_clarification",
+      "user_query": "Tôi muốn đặt khách sạn"
+    },
+    {
+      "id": "test_5_guardrail_refusal",
+      "user_query": "Giải giúp tôi bài lập trình Python về linked list"
+    }
+  ]
+}
+
